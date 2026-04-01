@@ -5,10 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alyssa R. Mrdjenovich — IT Internal Audit & Risk Consulting Leader</title>
   <meta name="description" content="Professional resume of Alyssa R. Mrdjenovich — 15+ years in IT audit, risk consulting, SOX compliance, and enterprise risk management.">
+
+  <!-- Security Headers -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='20' width='100' height='100' fill='%237C9070'/><text x='50' y='68' font-size='55' font-family='serif' fill='white' text-anchor='middle' font-weight='bold'>AM</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" crossorigin="anonymous">
   <style>
     /* ── Reset & Base ──────────────────────────────── */
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -673,16 +679,16 @@
 <nav id="navbar">
   <div class="nav-inner">
     <a href="#hero" class="nav-logo">A. Mrdjenovich</a>
-    <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+    <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
       <span></span><span></span><span></span>
     </button>
-    <ul class="nav-links">
-      <li><a href="#about" onclick="this.closest('.nav-links').classList.remove('open')">About</a></li>
-      <li><a href="#experience" onclick="this.closest('.nav-links').classList.remove('open')">Experience</a></li>
-      <li><a href="#skills" onclick="this.closest('.nav-links').classList.remove('open')">Skills</a></li>
-      <li><a href="#education" onclick="this.closest('.nav-links').classList.remove('open')">Education</a></li>
-      <li><a href="#certifications" onclick="this.closest('.nav-links').classList.remove('open')">Certifications</a></li>
-      <li><a href="#affiliations" onclick="this.closest('.nav-links').classList.remove('open')">Community</a></li>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#affiliations">Community</a></li>
     </ul>
   </div>
 </nav>
@@ -694,17 +700,17 @@
     <h1>Alyssa R. Mrdjenovich</h1>
     <p class="hero-title">IT Internal Audit &amp; Risk Consulting Leader</p>
     <div class="hero-contact">
-      <a href="mailto:amrdjenovich@gmail.com">
+      <a href="#" class="email-link" data-u="amrdjenovich" data-d="gmail.com">
         <span class="contact-icon">
           <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
         </span>
-        amrdjenovich@gmail.com
+        <span class="email-text">Loading...</span>
       </a>
-      <a href="tel:+19548373754">
+      <a href="#" class="phone-link" data-p="KzE5NTQ4MzczNzU0" data-t="KDk1NCkgODM3LTM3NTQ=">
         <span class="contact-icon">
           <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57.55 0 1 .45 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.58.11.35.03.74-.24 1.01l-2.21 2.2z"/></svg>
         </span>
-        (954) 837-3754
+        <span class="phone-text">Loading...</span>
       </a>
       <span>
         <span class="contact-icon">
@@ -1002,15 +1008,17 @@
 <footer>
   <div class="footer-name">Alyssa R. Mrdjenovich</div>
   <div class="footer-links">
-    <a href="mailto:amrdjenovich@gmail.com">amrdjenovich@gmail.com</a>
-    <a href="tel:+19548373754">(954) 837-3754</a>
+    <a href="#" class="email-link" data-u="amrdjenovich" data-d="gmail.com"><span class="email-text">Loading...</span></a>
+    <a href="#" class="phone-link" data-p="KzE5NTQ4MzczNzU0" data-t="KDk1NCkgODM3LTM3NTQ="><span class="phone-text">Loading...</span></a>
     <a href="#hero">Back to Top ↑</a>
   </div>
-  <p class="footer-copy">&copy; 2025 Alyssa R. Mrdjenovich. All rights reserved.</p>
+  <p class="footer-copy">&copy; 2026 Alyssa R. Mrdjenovich. All rights reserved.</p>
 </footer>
 
-<!-- Minimal inline JS for scroll animations and nav shadow -->
+<!-- Hardened JS — no inline handlers, email/phone obfuscation -->
 <script>
+  'use strict';
+
   // Intersection Observer for fade-in animations
   const obs = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
@@ -1020,6 +1028,33 @@
   // Nav shadow on scroll
   window.addEventListener('scroll', () => {
     document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // Mobile nav toggle (replaces inline onclick)
+  document.getElementById('navToggle').addEventListener('click', () => {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+  document.querySelectorAll('#navLinks a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('navLinks').classList.remove('open');
+    });
+  });
+
+  // Deobfuscate email (hidden from bots, visible to humans)
+  document.querySelectorAll('.email-link').forEach(el => {
+    const u = el.dataset.u;
+    const d = el.dataset.d;
+    const addr = u + '@' + d;
+    el.href = 'mail' + 'to:' + addr;
+    el.querySelector('.email-text').textContent = addr;
+  });
+
+  // Deobfuscate phone
+  document.querySelectorAll('.phone-link').forEach(el => {
+    const phone = atob(el.dataset.p);
+    const display = atob(el.dataset.t);
+    el.href = 'te' + 'l:' + phone;
+    el.querySelector('.phone-text').textContent = display;
   });
 </script>
 
